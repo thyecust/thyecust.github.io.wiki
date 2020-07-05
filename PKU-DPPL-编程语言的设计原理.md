@@ -2,4 +2,4 @@
 
 这门课使用的教材是
 
-* [TAPL / Types and Programming Languages](../TAPL)
+* [TAPL / Types and Programming Languages](./TAPL)
