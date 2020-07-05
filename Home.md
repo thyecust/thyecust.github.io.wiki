@@ -2,6 +2,10 @@
 
 Welcome to the thyecust.github.io wiki!
 
+## Course
+
+* [PKU-DPPL / 编程语言的设计原理](./PKU-DPPL)
+
 ## Reading
 
 ### Programming
