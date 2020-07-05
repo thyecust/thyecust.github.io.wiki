@@ -14,3 +14,4 @@ Welcome to the thyecust.github.io wiki!
 * [Programming Language Pragmatics]
 * [Engineering a Compiler]
 * [CSAPP / Computer Systems: A Programmer's Perspective]
+* [Modern Compiler Implementation in ML]
